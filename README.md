@@ -7,17 +7,16 @@ I specialize in transforming ideas into prompts , user-friendly web applications
 
 ---
 
-## 🛡️ Flagship Project: აშკარაა (PhishGuard)
+## 🛡️ Flagship Project: მატიანე (chronicle)
 
-> **The Next-Generation Anti-Phishing & Scam Detection Platform for Senior Citizens in Georgia**
+> **Gamefication based Game for history lovers  in Georgia**
 
-**[ 🚀 Launch Live Application ](https://bolt.new/p/72195046)**
+**[ 🚀 Launch Live Application https://chronicle-580268655673.europe-west1.run.app/
 
 ---
 
 ### 📌 Vision & Problem Statement
-In an era of rising digital deception, social engineering, and targeted phishing attacks, non-tech-savvy users—especially senior citizens—require immediate, zero-friction protection. **აშკარაა** (*"Obvious / Clear"*) was engineered as a high-precision security platform designed to detect, analyze, and neutralize fraud vectors across Georgian & English SMS, email communications, and suspicious web URLs before compromise occurs.
-
+In an era of Ai learning has become easier.You can test yourself and acquire knoweledge using მატიანე.
 ### 🎨 Brand Identity & Accessibility Standards
 * **Senior-Centric UI/UX:** Designed with high-contrast color systems, clear typography (minimum 18px body text), and reassuring Georgian language explanations.
 * **Design Philosophy:** Architected at the intersection of **Minimalism**, **Industrial Functionalism**, and **Mid-Century Modern** design principles.
